@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+
+/* superfamilia Saira: cuerpo, condensada para títulos y stencil para la marca. */
+@theme {
+    --font-sans: "Saira", system-ui, sans-serif;
+    --font-display: "Saira Condensed", system-ui, sans-serif;
+    --font-stencil: "Saira Stencil One", "Saira Condensed", system-ui, sans-serif;
+    --font-mono-tech: "Saira Condensed", system-ui, sans-serif;
+}
+
+@layer base {
+    body {
+        @apply bg-zinc-950 text-zinc-200;
+    }
+
+    /* foco visible para navegación por teclado (accesibilidad). */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible {
+        outline: 2px solid #fbbf24;
+        outline-offset: 2px;
+    }
+}
+
+@layer components {
+    .h1 {
+        @apply font-display text-4xl md:text-5xl font-bold uppercase tracking-wide text-amber-400 mb-6;
+    }
+
+    .h2 {
+        @apply font-display text-2xl font-semibold uppercase tracking-wide text-amber-400 mb-4;
+    }
+
+    .input {
+        @apply w-full p-2 rounded bg-zinc-900 border border-zinc-700 outline-none focus:border-amber-500;
+    }
+
+    .btn {
+        @apply px-4 py-2 rounded bg-amber-500 text-zinc-950 font-semibold tracking-wide hover:bg-amber-400 disabled:opacity-50 transition-colors;
+    }
+
+    .card {
+        @apply p-6 rounded border border-zinc-800 bg-zinc-900/50;
+    }
+}

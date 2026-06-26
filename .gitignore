@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Build
+dist/
+dist-ssr/
+
+# Entorno (no usamos .env, pero por las dudas)
+.env
+.env.*
+
+# Sistema / editor
+.DS_Store
+*.local
+.vscode/*
+!.vscode/extensions.json
+
+# Apuntes propios
+docs/
