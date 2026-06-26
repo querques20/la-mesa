@@ -1,0 +1,9 @@
+Carrera: Diseño y Desarrollo Web
+Materia: Clientes Web Mobile
+Cuatrimestre: 4to cuatrimestre
+Año: 2026
+Turno: Mañana
+Comisión: DWM4AP
+Apellido y nombre: Alvarez, Facundo
+Docente: Santiago Gallino
+Carácter de entrega: 2do parcial
